@@ -5,5 +5,5 @@
   (fp_text value TP (at 0 -0.5) (layer F.Fab) hide
     (effects (font (size 1 1) (thickness 0.15)))
   )
-  (pad 1 smd roundrect (at 0 0) (size 0.6 1.2) (layers F.Cu F.Mask)(roundrect_rratio 0.25))
+  (pad 1 smd roundrect (at 0 0) (size 0.8 1.4) (layers F.Cu F.Mask)(roundrect_rratio 0.25))
 )
