@@ -1651,6 +1651,26 @@
 		)
 		(uuid "f8fd67cf-d5ca-4929-8ca6-dc2ebdf40ee5")
 	)
+	(label "RC_IN_2"
+		(at 50.8 97.79 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "a68e9223-dec7-4460-9166-5527b9ecbd82")
+	)
+	(label "RC_IN_3"
+		(at 50.8 105.41 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "c28c6a5c-3466-4019-be52-62d615a7f145")
+	)
 	(symbol
 		(lib_id "custom:TP")
 		(at 40.64 62.23 180)
