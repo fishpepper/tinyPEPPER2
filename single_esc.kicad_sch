@@ -1746,7 +1746,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1764,7 +1764,7 @@
 							)
 						)
 					)
-					(number "5"
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2574,6 +2574,16 @@
 			(type default)
 		)
 		(uuid "0ca4165a-3645-4263-808e-32cdbca89b5f")
+	)
+	(wire
+		(pts
+			(xy 127 86.36) (xy 127 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3a1c9e2-7b4d-4e8a-9c6f-1d2e3a4b5c6d")
 	)
 	(wire
 		(pts
@@ -7154,10 +7164,10 @@
 		(pin "8"
 			(uuid "fb9be602-1a4d-440b-b7e6-354a68dcf944")
 		)
-		(pin "3"
+		(pin "5"
 			(uuid "6fcea26f-b0c6-4b7e-baef-8dbe7125964c")
 		)
-		(pin "5"
+		(pin "9"
 			(uuid "b130aacb-1852-4a16-a3b5-1de2c7746156")
 		)
 		(instances
@@ -9053,10 +9063,10 @@
 		(pin "8"
 			(uuid "b1aa2a3c-69ef-4a46-8853-ef984b8776b4")
 		)
-		(pin "3"
+		(pin "5"
 			(uuid "d1dd4913-de8f-4670-a9a9-a631c03f715d")
 		)
-		(pin "5"
+		(pin "9"
 			(uuid "d01fd826-ba88-4f49-b654-a476d7b43128")
 		)
 		(instances
@@ -9602,10 +9612,10 @@
 		(pin "8"
 			(uuid "1f8de2f0-f9de-45a8-9f30-fc9f089b8a82")
 		)
-		(pin "3"
+		(pin "5"
 			(uuid "b2fb7be2-c8b5-42a7-9e28-b5e96029a15c")
 		)
-		(pin "5"
+		(pin "9"
 			(uuid "bab303b1-fc9f-4a1d-94bd-c9c98fe32fb8")
 		)
 		(instances

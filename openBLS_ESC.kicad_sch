@@ -200,7 +200,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "custom:AP131-30"
+		(symbol "custom:AP7375-30W5-7"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -216,7 +216,7 @@
 					)
 				)
 			)
-			(property "Value" "AP131-30"
+			(property "Value" "AP7375-30W5-7"
 				(at 0 5.715 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -238,7 +238,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.diodes.com/_files/datasheets/AP131.pdf"
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP7375.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -249,7 +249,7 @@
 					)
 				)
 			)
-			(property "Description" "300mA low dropout linear regulator, shutdown pin, 3.0V fixed positive output, SOT-23-5"
+			(property "Description" "300mA wide-Vin (3-45V) LDO, EN pin, 3.0V fixed positive output, SOT-25 (W5) -- drop-in replacement for AP131-30 (which was only rated to 6V input, insufficient for 2S)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -260,7 +260,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "linear regulator ldo fixed positive"
+			(property "ki_keywords" "linear regulator ldo fixed positive wide vin"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -282,7 +282,7 @@
 					)
 				)
 			)
-			(symbol "AP131-30_0_1"
+			(symbol "AP7375-30W5-7_0_1"
 				(rectangle
 					(start -5.08 4.445)
 					(end 5.08 -5.08)
@@ -295,7 +295,7 @@
 					)
 				)
 			)
-			(symbol "AP131-30_1_1"
+			(symbol "AP7375-30W5-7_1_1"
 				(pin power_in line
 					(at -7.62 2.54 0)
 					(length 2.54)
@@ -350,10 +350,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin no_connect line
 					(at 7.62 0 180)
 					(length 2.54)
-					(name "BP"
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1143,16 +1143,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 46.99) (xy 78.105 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "097dabb6-fa6e-4592-99e6-4708475b7f08")
-	)
-	(wire
-		(pts
 			(xy 83.82 46.99) (xy 83.82 44.45)
 		)
 		(stroke
@@ -1550,16 +1540,6 @@
 			(type default)
 		)
 		(uuid "d696117d-e413-44ae-a16f-8e7a0a8a693f")
-	)
-	(wire
-		(pts
-			(xy 78.105 54.61) (xy 78.105 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e262eb5a-41b8-4a6f-a73e-c391565af8d0")
 	)
 	(wire
 		(pts
@@ -2487,7 +2467,7 @@
 		)
 	)
 	(symbol
-		(lib_id "custom:AP131-30")
+		(lib_id "custom:AP7375-30W5-7")
 		(at 57.15 46.99 0)
 		(unit 1)
 		(body_style 1)
@@ -2507,7 +2487,7 @@
 				)
 			)
 		)
-		(property "Value" "AP131-30"
+		(property "Value" "AP7375-30W5-7"
 			(at 57.15 39.9796 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2725,85 +2705,6 @@
 			(project "openBLS_ESC"
 				(path "/b5480a8a-eaf5-4e3b-b19a-0cc821568b0c"
 					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "custom:C")
-		(at 78.105 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-000058af6e2a")
-		(property "Reference" "C3"
-			(at 81.026 49.6316 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10n"
-			(at 81.026 51.943 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "custom:C_0402_CUSTOM"
-			(at 79.0702 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.105 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 78.105 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "924c70e7-20a1-455a-ac0e-ffbb190d4124")
-		)
-		(pin "2"
-			(uuid "42800058-22ab-4253-8060-426cc55805ab")
-		)
-		(instances
-			(project "openBLS_ESC"
-				(path "/b5480a8a-eaf5-4e3b-b19a-0cc821568b0c"
-					(reference "C3")
 					(unit 1)
 				)
 			)
