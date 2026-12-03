@@ -1040,12 +1040,6 @@
 		(uuid "3b2cb845-916c-4691-a60d-3dcd9ca9c157")
 	)
 	(junction
-		(at 78.105 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3e14fa08-b0ce-45ac-b204-bb0df8dee90d")
-	)
-	(junction
 		(at 113.03 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1641,16 +1635,6 @@
 		)
 		(uuid "92fd5112-7081-4a15-82e5-e51d10678168")
 	)
-	(label "RC_IN_0"
-		(at 50.8 85.09 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "f8fd67cf-d5ca-4929-8ca6-dc2ebdf40ee5")
-	)
 	(label "RC_IN_2"
 		(at 50.8 97.79 0)
 		(effects
@@ -1670,6 +1654,16 @@
 			(justify left bottom)
 		)
 		(uuid "c28c6a5c-3466-4019-be52-62d615a7f145")
+	)
+	(label "RC_IN_0"
+		(at 50.8 85.09 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "f8fd67cf-d5ca-4929-8ca6-dc2ebdf40ee5")
 	)
 	(symbol
 		(lib_id "custom:TP")
@@ -2583,7 +2577,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058af4b96")
-		(property "Reference" "C4"
+		(property "Reference" "C3"
 			(at 86.741 49.6316 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2645,7 +2639,7 @@
 		(instances
 			(project "openBLS_ESC"
 				(path "/b5480a8a-eaf5-4e3b-b19a-0cc821568b0c"
-					(reference "C4")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -2742,7 +2736,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "779f163f-c25e-4621-93ce-3388a58079cb")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG02"
 			(at 30.48 56.515 0)
 			(hide yes)
 			(show_name no)
@@ -2802,7 +2796,7 @@
 		(instances
 			(project "openBLS_ESC"
 				(path "/b5480a8a-eaf5-4e3b-b19a-0cc821568b0c"
-					(reference "#FLG01")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -2820,7 +2814,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "98821d69-900e-40df-a490-25be1e9d240b")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG01"
 			(at 29.21 71.755 0)
 			(hide yes)
 			(show_name no)
@@ -2880,7 +2874,7 @@
 		(instances
 			(project "openBLS_ESC"
 				(path "/b5480a8a-eaf5-4e3b-b19a-0cc821568b0c"
-					(reference "#FLG02")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)

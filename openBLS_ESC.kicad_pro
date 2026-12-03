@@ -1171,7 +1171,7 @@
         "uuid": "b5480a8a-eaf5-4e3b-b19a-0cc821568b0c"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-60,BL_TX1-4,C1-20,FET1-12,H1-4,OUT_A1-4,OUT_B1-4,OUT_C1-4,R1-80,T1-12,TP1-14,U1-5",
+    "used_designators": "#FLG1-2,#PWR1-68,BL_TX1-4,C1-35,D1-12,FET1-12,H1-4,OUT_A1-4,OUT_B1-4,OUT_C1-4,R1-96,T1-12,TP1-14,U1-9",
     "variants": []
   },
   "sheets": [
