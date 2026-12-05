@@ -5672,7 +5672,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 16V"
+		(property "Value" "22u 25V"
 			(at 45.8724 73.914 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5939,7 +5939,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 16V"
+		(property "Value" "22u 25V"
 			(at 50.9524 73.914 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6030,7 +6030,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 16V"
+		(property "Value" "22u 25V"
 			(at 56.0324 73.914 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8517,7 +8517,7 @@
 				)
 			)
 		)
-		(property "Value" "1u 16V"
+		(property "Value" "1u 25V"
 			(at 179.07 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8791,7 +8791,7 @@
 				)
 			)
 		)
-		(property "Value" "10u 16V"
+		(property "Value" "10u 25V"
 			(at 128.27 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9339,7 +9339,7 @@
 				)
 			)
 		)
-		(property "Value" "1u 16V"
+		(property "Value" "1u 25V"
 			(at 179.07 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9431,7 +9431,7 @@
 				)
 			)
 		)
-		(property "Value" "1u 16V"
+		(property "Value" "1u 25V"
 			(at 179.07 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
