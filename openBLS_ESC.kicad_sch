@@ -2136,7 +2136,7 @@
 				)
 			)
 		)
-		(property "Value" "22u"
+		(property "Value" "22u 16V"
 			(at 71.12 53.2638 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2588,7 +2588,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "4.7u"
 			(at 86.741 51.943 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2667,7 +2667,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 16V"
 			(at 39.116 50.673 0)
 			(show_name no)
 			(do_not_autoplace no)
