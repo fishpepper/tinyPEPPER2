@@ -1847,7 +1847,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:tp_SMD_0.6x1.2"
+		(property "Footprint" "custom:TP_POWER_PAD_DOUBLESIDED"
 			(at 40.64 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -1922,7 +1922,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:tp_SMD_0.6x1.2"
+		(property "Footprint" "custom:TP_POWER_PAD_DOUBLESIDED"
 			(at 40.64 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -1997,7 +1997,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:tp_SMD_0.6x1.2"
+		(property "Footprint" "custom:TP_POWER_PAD_DOUBLESIDED"
 			(at 40.64 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -2072,7 +2072,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:tp_SMD_0.6x1.2"
+		(property "Footprint" "custom:TP_POWER_PAD_DOUBLESIDED"
 			(at 40.64 105.41 0)
 			(hide yes)
 			(show_name no)
