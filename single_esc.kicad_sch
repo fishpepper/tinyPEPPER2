@@ -5681,7 +5681,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 25V"
+		(property "Value" "10u 25V"
 			(at 45.8724 73.914 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5948,7 +5948,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 25V"
+		(property "Value" "10u 25V"
 			(at 50.9524 73.914 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6039,7 +6039,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 25V"
+		(property "Value" "10u 25V"
 			(at 56.0324 73.914 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7549,7 +7549,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54"
+		(property "Value" "BAT54WS"
 			(at 182.88 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7559,7 +7559,18 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:SOD-123"
+		(property "Footprint" "custom:D_SOD-323"
+			(at 180.34 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C304155"
 			(at 180.34 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -7727,7 +7738,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54"
+		(property "Value" "BAT54WS"
 			(at 182.88 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7737,7 +7748,18 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:SOD-123"
+		(property "Footprint" "custom:D_SOD-323"
+			(at 180.34 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C304155"
 			(at 180.34 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -8632,7 +8654,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54"
+		(property "Value" "BAT54WS"
 			(at 182.88 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8642,7 +8664,18 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:SOD-123"
+		(property "Footprint" "custom:D_SOD-323"
+			(at 180.34 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C304155"
 			(at 180.34 116.84 0)
 			(hide yes)
 			(show_name no)
