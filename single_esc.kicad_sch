@@ -1049,6 +1049,25 @@
 						)
 					)
 				)
+				(pin passive line
+					(at -20.32 7.62 0)
+					(length 7.62)
+					(hide yes)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 				(pin no_connect line
 					(at -2.54 -45 90)
 					(length 7.62)
