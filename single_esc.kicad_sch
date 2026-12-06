@@ -245,24 +245,6 @@
 			)
 			(symbol "CUSTOM_D_1_1"
 				(pin passive line
-					(at 0 3.81 270)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
 					(at 0 -3.81 90)
 					(length 2.54)
 					(name "K"
@@ -273,6 +255,24 @@
 						)
 					)
 					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1737,6 +1737,44 @@
 					)
 				)
 				(pin passive line
+					(at 0 10.16 270)
+					(length 2.54)
+					(hide yes)
+					(name "D1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 10.16 270)
+					(length 2.54)
+					(hide yes)
+					(name "D1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
 					(at 0 -10.16 90)
 					(length 2.54)
 					(name "S2"
@@ -1747,6 +1785,44 @@
 						)
 					)
 					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(hide yes)
+					(name "S2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(hide yes)
+					(name "S2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1791,45 +1867,7 @@
 					)
 				)
 				(pin passive line
-					(at 0.0 10.16 270)
-					(length 2.54)
-					(hide yes)
-					(name "D1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0.0 10.16 270)
-					(length 2.54)
-					(hide yes)
-					(name "D1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0.0 10.16 270)
+					(at 0 10.16 270)
 					(length 2.54)
 					(hide yes)
 					(name "D1"
@@ -1840,44 +1878,6 @@
 						)
 					)
 					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0.0 -10.16 90)
-					(length 2.54)
-					(hide yes)
-					(name "S2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0.0 -10.16 90)
-					(length 2.54)
-					(hide yes)
-					(name "S2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2349,30 +2349,6 @@
 		)
 	)
 	(junction
-		(at 233.68 41.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7655f0be-082e-41f9-92ad-99ddc59b8418")
-	)
-	(junction
-		(at 238.76 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "da1a1568-2db8-4fe9-bcaf-693c2ff9148c")
-	)
-	(junction
-		(at 243.84 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cb7536ea-a849-4502-8efe-722f45aa9665")
-	)
-	(junction
-		(at 238.76 26.035)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b930ad28-361e-4b1d-bc61-95cc6d1d0fc2")
-	)
-	(junction
 		(at 176.53 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2445,6 +2421,12 @@
 		(uuid "6deb8f91-6639-466b-870c-deb65ccebe21")
 	)
 	(junction
+		(at 233.68 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7655f0be-082e-41f9-92ad-99ddc59b8418")
+	)
+	(junction
 		(at 193.04 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2505,6 +2487,12 @@
 		(uuid "b85846f2-a65c-4be5-9fc2-93f7118456b9")
 	)
 	(junction
+		(at 238.76 26.035)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b930ad28-361e-4b1d-bc61-95cc6d1d0fc2")
+	)
+	(junction
 		(at 187.96 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2523,6 +2511,12 @@
 		(uuid "c02623c2-11ff-44a1-a342-17c6ce2befe9")
 	)
 	(junction
+		(at 243.84 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cb7536ea-a849-4502-8efe-722f45aa9665")
+	)
+	(junction
 		(at 233.68 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2533,6 +2527,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cc0a38da-afa1-4d6e-9432-f5ba695f6ca8")
+	)
+	(junction
+		(at 238.76 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "da1a1568-2db8-4fe9-bcaf-693c2ff9148c")
 	)
 	(junction
 		(at 176.53 101.6)
@@ -3076,7 +3076,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 47.625) (xy 238.76 51.435)
+			(xy 238.76 40.005) (xy 238.76 51.435)
 		)
 		(stroke
 			(width 0)
@@ -3823,16 +3823,6 @@
 			(type default)
 		)
 		(uuid "b520382c-337f-45dc-a500-f92d2530d950")
-	)
-	(wire
-		(pts
-			(xy 238.76 40.005) (xy 238.76 47.625)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8f37dc8-a4f8-46fa-bc33-6206def3d587")
 	)
 	(wire
 		(pts
@@ -7222,6 +7212,21 @@
 		(pin "9"
 			(uuid "b130aacb-1852-4a16-a3b5-1de2c7746156")
 		)
+		(pin "3"
+			(uuid "7d72640c-33b3-4456-9517-704742715c25")
+		)
+		(pin "4"
+			(uuid "2e9dec1f-0a49-41e6-816f-7f83a25bb352")
+		)
+		(pin "6"
+			(uuid "81b591ed-345f-4706-b9a0-3bf1385762f7")
+		)
+		(pin "7"
+			(uuid "60389851-c7c4-4171-a298-821be0e14a18")
+		)
+		(pin "10"
+			(uuid "4414745e-33f2-47e6-ae40-534571570732")
+		)
 		(instances
 			(project "openBLS_ESC"
 				(path "/b5480a8a-eaf5-4e3b-b19a-0cc821568b0c/00000000-0000-0000-0000-000057f7ac44"
@@ -9209,6 +9214,21 @@
 		(pin "9"
 			(uuid "d01fd826-ba88-4f49-b654-a476d7b43128")
 		)
+		(pin "3"
+			(uuid "426e96c8-05a7-4d3b-99e7-0890f5c56fd8")
+		)
+		(pin "4"
+			(uuid "e687bc72-98fa-4e8f-8703-5564cec21149")
+		)
+		(pin "6"
+			(uuid "08b0d181-928d-4ab3-aad1-a0d19a1f133b")
+		)
+		(pin "7"
+			(uuid "5183342a-c447-43bc-b049-fbea166ae04a")
+		)
+		(pin "10"
+			(uuid "be0e385a-ff3d-4b9c-b835-1ae21aa03483")
+		)
 		(instances
 			(project "openBLS_ESC"
 				(path "/b5480a8a-eaf5-4e3b-b19a-0cc821568b0c/00000000-0000-0000-0000-000057f7ac44"
@@ -9757,6 +9777,21 @@
 		)
 		(pin "9"
 			(uuid "bab303b1-fc9f-4a1d-94bd-c9c98fe32fb8")
+		)
+		(pin "3"
+			(uuid "1f8b9a77-144a-480a-b862-8fd7b470426e")
+		)
+		(pin "4"
+			(uuid "30f8df5a-1985-4e9c-a602-0773a15d6a9e")
+		)
+		(pin "6"
+			(uuid "0dc885d2-ceca-426d-b46c-09259c1ed5a5")
+		)
+		(pin "7"
+			(uuid "cb7d83f8-efd7-402c-9722-e1ed635501a2")
+		)
+		(pin "10"
+			(uuid "99cdbc44-4029-4058-a54c-2830b9677228")
 		)
 		(instances
 			(project "openBLS_ESC"

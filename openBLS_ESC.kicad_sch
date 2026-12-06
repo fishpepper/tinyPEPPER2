@@ -1697,7 +1697,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:TP_POWER_PAD_DOUBLESIDED"
+		(property "Footprint" "custom:TP_BATT_PAD_D1.5"
 			(at 40.64 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -1772,7 +1772,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:TP_POWER_PAD_DOUBLESIDED"
+		(property "Footprint" "custom:TP_BATT_PAD_D1.5"
 			(at 40.64 68.58 0)
 			(hide yes)
 			(show_name no)
