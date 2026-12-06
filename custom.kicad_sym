@@ -7351,14 +7351,14 @@
 			(pin input line
 				(at -20.32 31.75 0)
 				(length 7.62)
-				(name "HIN1"
+				(name "HIN3"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "22"
+				(number "24"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7387,14 +7387,14 @@
 			(pin input line
 				(at -20.32 -36.83 0)
 				(length 7.62)
-				(name "HIN3"
+				(name "HIN1"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "24"
+				(number "22"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7405,14 +7405,14 @@
 			(pin input line
 				(at -20.32 29.21 0)
 				(length 7.62)
-				(name "LIN1"
+				(name "LIN3"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7441,14 +7441,14 @@
 			(pin input line
 				(at -20.32 -34.29 0)
 				(length 7.62)
-				(name "LIN3"
+				(name "LIN1"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "3"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7514,14 +7514,14 @@
 			(pin power_in line
 				(at 20.32 29.21 180)
 				(length 7.62)
-				(name "VB1"
+				(name "VB3"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "20"
+				(number "14"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7532,14 +7532,14 @@
 			(pin output line
 				(at 20.32 31.75 180)
 				(length 7.62)
-				(name "HO1"
+				(name "HO3"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "19"
+				(number "13"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7550,14 +7550,14 @@
 			(pin passive line
 				(at 20.32 34.29 180)
 				(length 7.62)
-				(name "VS1"
+				(name "VS3"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "18"
+				(number "12"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7568,14 +7568,14 @@
 			(pin output line
 				(at 20.32 36.83 180)
 				(length 7.62)
-				(name "LO1"
+				(name "LO3"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "11"
+				(number "9"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7658,14 +7658,14 @@
 			(pin power_in line
 				(at 20.32 -36.83 180)
 				(length 7.62)
-				(name "VB3"
+				(name "VB1"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "14"
+				(number "20"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7676,14 +7676,14 @@
 			(pin output line
 				(at 20.32 -34.29 180)
 				(length 7.62)
-				(name "HO3"
+				(name "HO1"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "13"
+				(number "19"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7694,14 +7694,14 @@
 			(pin passive line
 				(at 20.32 -31.75 180)
 				(length 7.62)
-				(name "VS3"
+				(name "VS1"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "12"
+				(number "18"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7712,14 +7712,14 @@
 			(pin output line
 				(at 20.32 -29.21 180)
 				(length 7.62)
-				(name "LO3"
+				(name "LO1"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "9"
+				(number "11"
 					(effects
 						(font
 							(size 1.27 1.27)
