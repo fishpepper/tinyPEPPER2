@@ -6680,7 +6680,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:R_0402_CUSTOM"
+		(property "Footprint" "custom:R_0402_1005Metric"
 			(at 190.5 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7016,7 +7016,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:R_0402_CUSTOM"
+		(property "Footprint" "custom:R_0402_1005Metric"
 			(at 187.96 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -7861,7 +7861,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:R_0402_CUSTOM"
+		(property "Footprint" "custom:R_0402_1005Metric"
 			(at 115.57 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -7952,7 +7952,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:R_0402_CUSTOM"
+		(property "Footprint" "custom:R_0402_1005Metric"
 			(at 184.15 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -8219,7 +8219,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:R_0402_CUSTOM"
+		(property "Footprint" "custom:R_0402_1005Metric"
 			(at 190.5 153.035 0)
 			(hide yes)
 			(show_name no)
@@ -8310,7 +8310,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:R_0402_CUSTOM"
+		(property "Footprint" "custom:R_0402_1005Metric"
 			(at 196.85 159.385 0)
 			(hide yes)
 			(show_name no)
@@ -8401,7 +8401,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:R_0402_CUSTOM"
+		(property "Footprint" "custom:R_0402_1005Metric"
 			(at 187.96 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8492,7 +8492,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:R_0402_CUSTOM"
+		(property "Footprint" "custom:R_0402_1005Metric"
 			(at 187.96 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -8777,7 +8777,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:R_0402_CUSTOM"
+		(property "Footprint" "custom:R_0402_1005Metric"
 			(at 196.85 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -8960,7 +8960,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:R_0402_CUSTOM"
+		(property "Footprint" "custom:R_0402_1005Metric"
 			(at 184.15 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -9051,7 +9051,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:R_0402_CUSTOM"
+		(property "Footprint" "custom:R_0402_1005Metric"
 			(at 196.85 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -9702,7 +9702,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:R_0402_CUSTOM"
+		(property "Footprint" "custom:R_0402_1005Metric"
 			(at 190.5 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -9995,7 +9995,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:R_0402_CUSTOM"
+		(property "Footprint" "custom:R_0402_1005Metric"
 			(at 184.15 72.39 0)
 			(hide yes)
 			(show_name no)
