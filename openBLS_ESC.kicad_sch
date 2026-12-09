@@ -2157,6 +2157,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C96446"
+			(at 71.12 53.2638 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 71.12 57.15 0)
 			(show_name no)
@@ -2610,6 +2621,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C23733"
+			(at 86.741 51.943 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 83.82 50.8 0)
 			(show_name no)
@@ -2680,6 +2702,17 @@
 		)
 		(property "Footprint" "custom:C_0402_CUSTOM"
 			(at 37.1602 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C307331"
+			(at 39.116 50.673 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

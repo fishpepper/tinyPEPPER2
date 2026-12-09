@@ -4420,6 +4420,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C406735"
+			(at 99.06 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 88.9 91.44 0)
 			(show_name no)
@@ -4653,6 +4664,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 233.8578 55.2196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" "~"
 			(at 233.68 55.245 0)
 			(show_name no)
@@ -4739,6 +4761,17 @@
 			(effects
 				(font
 					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 238.9378 55.2196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -4831,6 +4864,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 244.0178 55.2196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" "~"
 			(at 243.84 55.245 0)
 			(show_name no)
@@ -4917,6 +4961,17 @@
 			(effects
 				(font
 					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 233.8578 36.1696 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -5009,6 +5064,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 238.9378 36.1696 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" "~"
 			(at 238.76 36.195 0)
 			(show_name no)
@@ -5095,6 +5161,17 @@
 			(effects
 				(font
 					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 244.0178 36.1696 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -5450,6 +5527,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C307331"
+			(at 40.7924 73.914 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" "~"
 			(at 40.64 71.755 0)
 			(show_name no)
@@ -5714,6 +5802,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C96446"
+			(at 45.8724 73.914 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" "~"
 			(at 45.72 71.755 0)
 			(show_name no)
@@ -5800,6 +5899,17 @@
 			(effects
 				(font
 					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "LCSC Part" "C11702"
+			(at 42.5196 88.7222 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -5981,6 +6091,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C96446"
+			(at 50.9524 73.914 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" "~"
 			(at 50.8 71.755 0)
 			(show_name no)
@@ -6069,6 +6190,17 @@
 			(effects
 				(font
 					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "LCSC Part" "C96446"
+			(at 56.0324 73.914 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -6161,6 +6293,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25879"
+			(at 250.8504 42.0878 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" "~"
 			(at 250.825 41.91 0)
 			(show_name no)
@@ -6250,6 +6393,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25879"
+			(at 258.4704 45.8978 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" "~"
 			(at 258.445 45.72 0)
 			(show_name no)
@@ -6336,6 +6490,17 @@
 			(effects
 				(font
 					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "LCSC Part" "C25879"
+			(at 266.0904 49.7078 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -6515,6 +6680,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C11702"
+			(at 59.6646 55.0672 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" "~"
 			(at 59.69 55.245 0)
 			(show_name no)
@@ -6682,6 +6858,17 @@
 		)
 		(property "Footprint" "custom:R_0402_1005Metric"
 			(at 190.5 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 190.5 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6861,6 +7048,17 @@
 		)
 		(property "Footprint" "custom:FD6288Q"
 			(at 149.86 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C328453"
+			(at 152.4 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7196,6 +7394,17 @@
 		)
 		(property "Footprint" "custom:SIZ340DT_PowerPAIR33"
 			(at 203.2 137.795 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C269268"
+			(at 208.788 128.778 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7581,7 +7790,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C304155"
+		(property "LCSC Part" "C304155"
 			(at 180.34 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -7770,7 +7979,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C304155"
+		(property "LCSC Part" "C304155"
 			(at 180.34 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -8230,6 +8439,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 190.246 153.924 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 190.5 153.035 0)
 			(hide yes)
@@ -8312,6 +8532,17 @@
 		)
 		(property "Footprint" "custom:R_0402_1005Metric"
 			(at 196.85 159.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 196.596 161.036 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8595,6 +8826,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C52923"
+			(at 179.07 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 176.53 72.39 0)
 			(hide yes)
@@ -8686,7 +8928,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C304155"
+		(property "LCSC Part" "C304155"
 			(at 180.34 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8788,6 +9030,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 196.85 94.488 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 196.85 93.98 0)
 			(hide yes)
@@ -8871,6 +9124,17 @@
 		)
 		(property "Footprint" "custom:C_0603_CUSTOM"
 			(at 125.73 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C96446"
+			(at 128.27 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9062,6 +9326,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 196.596 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 196.85 125.73 0)
 			(hide yes)
@@ -9231,6 +9506,17 @@
 		)
 		(property "Footprint" "custom:SIZ340DT_PowerPAIR33"
 			(at 203.2 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C269268"
+			(at 207.772 94.996 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9443,6 +9729,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C52923"
+			(at 179.07 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 176.53 138.43 0)
 			(hide yes)
@@ -9526,6 +9823,17 @@
 		)
 		(property "Footprint" "custom:C_0402_CUSTOM"
 			(at 176.53 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C52923"
+			(at 179.07 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9713,6 +10021,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 190.754 88.392 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 190.5 87.63 0)
 			(hide yes)
@@ -9795,6 +10114,17 @@
 		)
 		(property "Footprint" "custom:SIZ340DT_PowerPAIR33"
 			(at 203.2 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C269268"
+			(at 208.026 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
