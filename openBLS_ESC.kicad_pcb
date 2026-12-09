@@ -223,6 +223,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C406735"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "edaa8703-15ae-4d9b-a4db-90e1675e9183")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-000057f7ac44/00000000-0000-0000-0000-000057f76060")
 		(sheetname "/single esc 1/")
 		(sheetfile "single_esc.kicad_sch")
@@ -545,6 +558,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C406735"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a7701fe-e1c1-437f-928e-0118c061b182")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2868,6 +2894,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25879"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f05eb48c-bb2f-43c3-970a-a45bcf96c380")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7b0c0/00000000-0000-0000-0000-000058adfdda")
 		(sheetname "/single esc 2/")
@@ -3059,6 +3098,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25879"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f19a1612-fc55-4c27-b420-349d46e45663")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -3256,6 +3308,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25879"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d832cb1-6069-4161-a657-a57fd69ee364")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7b0c0/00000000-0000-0000-0000-000058adff04")
 		(sheetname "/single esc 2/")
@@ -3447,6 +3512,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25879"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6278dd6c-d93e-4f4d-8930-5e036d777323")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -3644,6 +3722,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25879"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93934a8d-30ee-4034-9702-96192aa25ca6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057fb3aac/00000000-0000-0000-0000-000058adfe8a")
 		(sheetname "/single esc 3/")
@@ -3835,6 +3926,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25879"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fdb6dca8-8820-41b1-8a74-f872c3f1e519")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4032,6 +4136,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C11702"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6327cd06-eaf0-4017-aba3-a4fe13dd846c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7ac44/00000000-0000-0000-0000-000057f79dfa")
 		(sheetname "/single esc 1/")
@@ -4223,6 +4340,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C11702"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "65f9dd2e-fc00-4612-ae81-121bb6657947")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4420,6 +4550,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7e66dfa-366a-41a4-83c2-f0a917f1dd62")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7b0c0/00000000-0000-0000-0000-000057f788ee")
 		(sheetname "/single esc 2/")
@@ -4611,6 +4754,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ec157bf-cfe7-4a9e-8e2f-35ed828079a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4808,6 +4964,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e632f949-c906-4447-89ad-e13738667ba0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7b0c0/00000000-0000-0000-0000-000057f788f4")
 		(sheetname "/single esc 2/")
@@ -4999,6 +5168,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f36e66c5-346d-45eb-a393-43911ef0d70e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5196,6 +5378,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9ac20734-24b1-4bce-ac09-6d19853c37cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7b0c0/00000000-0000-0000-0000-000057f788fa")
 		(sheetname "/single esc 2/")
@@ -5387,6 +5582,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70261cea-db96-45a0-8811-83fdd2c77c13")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5584,6 +5792,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C11702"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "73a55325-117e-47f9-a159-98c8297130dc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057fb3aac/00000000-0000-0000-0000-000057f79dfa")
 		(sheetname "/single esc 3/")
@@ -5775,6 +5996,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "80f7f8aa-900e-4d02-a218-311caa8856b5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5972,6 +6206,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d69a347-64ba-4b68-9514-dd414259985e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057fb3aac/00000000-0000-0000-0000-000057f787a6")
 		(sheetname "/single esc 3/")
@@ -6163,6 +6410,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e2db54c-c890-4786-b487-68aced7021c7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -6360,6 +6620,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3661ce18-0988-4ad0-ab57-e35b441fd2fc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057fb3aac/00000000-0000-0000-0000-000057f787b5")
 		(sheetname "/single esc 3/")
@@ -6551,6 +6824,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "741300fa-9819-47ff-bd9a-84e6e793d5dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -6748,6 +7034,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57945133-4850-41cc-9919-748258949104")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057fb3aac/00000000-0000-0000-0000-000057f787c4")
 		(sheetname "/single esc 3/")
@@ -6939,6 +7238,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C11702"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c4ad1ee6-557a-426f-84a7-a39f1f8332a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -7138,6 +7450,19 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C96446"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d814fdf-e76c-419d-afd7-a2ed255a7b00")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C? C_????_* C_???? SMD*_c Capacitor*")
 		(path "/00000000-0000-0000-0000-000057f7ac44/00000000-0000-0000-0000-000058ad934b")
 		(sheetname "/single esc 1/")
@@ -7333,6 +7658,19 @@
 					(size 1.27 1.27)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C96446"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d5745e1-713a-4101-83c1-8a4ca7617ad3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(property ki_fp_filters "C? C_????_* C_???? SMD*_c Capacitor*")
@@ -7532,6 +7870,19 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C96446"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b2a2df71-990b-44ff-a1cb-5f855ae93430")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C? C_????_* C_???? SMD*_c Capacitor*")
 		(path "/00000000-0000-0000-0000-000057fb3af9/00000000-0000-0000-0000-000057f796eb")
 		(sheetname "/single esc 4/")
@@ -7726,6 +8077,19 @@
 					(size 1.27 1.27)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C96446"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8ffa787-5578-495d-81d3-9b6846db0390")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(property ki_fp_filters "C? C_????_* C_???? SMD*_c Capacitor*")
@@ -7924,6 +8288,19 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C96446"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "48efe1a5-acdc-4fb8-b0c1-bb64af754bed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C? C_????_* C_???? SMD*_c Capacitor*")
 		(path "/00000000-0000-0000-0000-000057fb3af9/00000000-0000-0000-0000-000058ad947f")
 		(sheetname "/single esc 4/")
@@ -8118,6 +8495,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C11702"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "057310c4-cdb7-4d31-b196-1d82232a0e50")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7ac44/00000000-0000-0000-0000-000058afe090")
 		(sheetname "/single esc 1/")
@@ -8309,6 +8699,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C11702"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "888125d8-5cf2-48f9-8492-151cb2c749d6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8798,6 +9201,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C23733"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "36e61ad9-f966-4f66-a7e8-27ad098bea7a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-000058af4b96")
 		(sheetname "/")
@@ -8987,6 +9403,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C307331"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9ff0f9f2-5f0d-4b97-a7f6-8d58e09cc045")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9186,6 +9615,19 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C96446"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ba624e92-1172-4178-a70f-da0d6042cb3c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C? C_????_* C_???? SMD*_c Capacitor*")
 		(path "/00000000-0000-0000-0000-000057f7ac44/00000000-0000-0000-0000-000057f796eb")
 		(sheetname "/single esc 1/")
@@ -9378,6 +9820,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C307331"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "012f1333-312b-460e-9e72-de2d04d1d9d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -10089,6 +10544,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f7e77b3e-6dc1-4143-bb4f-c90fe5295a46")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057fb3aac/db10356d-9e41-49ba-b0fd-9d280928be70")
 		(sheetname "/single esc 3/")
@@ -10623,6 +11091,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e068bb3f-fcec-4005-8565-e9ddfc8c5e1f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C304155"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc279a7a-3661-4130-9ec0-2e97b01ddd67")
 			(effects
 				(font
 					(size 1 1)
@@ -11199,6 +11680,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C269268"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "006bf524-a403-48cb-b738-6c7ae64430e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-000057fb3af9/ba881240-dd9c-4385-bebe-fe1c4b7b1fc1")
 		(sheetname "/single esc 4/")
 		(sheetfile "single_esc.kicad_sch")
@@ -11485,6 +11979,17 @@
 			(uuid "33269203-ebac-475a-bae3-69e4da55b32d")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "custom:R_0402_1005Metric"
 		(layer "F.Cu")
@@ -11533,6 +12038,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6919ea43-02b5-41cd-992a-737867e45d1a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11694,6 +12212,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6f3f96c0-5705-4dcd-8379-598404404516")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C304155"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c211bf4c-b5bd-4d12-8e1f-5932c2cbbcb3")
 			(effects
 				(font
 					(size 1 1)
@@ -11976,6 +12507,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "333e3d0d-d113-47a0-93e6-6070e3dc99a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7b0c0/db10356d-9e41-49ba-b0fd-9d280928be70")
 		(sheetname "/single esc 2/")
@@ -12122,6 +12666,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C52923"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9372b1c-c6a8-452e-a61a-dbcd51ed12a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12313,6 +12870,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C269268"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "77d154f8-ac89-4d5e-a9ab-3af5e2a1c0e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12605,6 +13175,17 @@
 			(uuid "fdc95868-abf3-4837-8a04-2be2155150a3")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "custom:C_0402_CUSTOM"
 		(layer "F.Cu")
@@ -12654,6 +13235,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C52923"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e04ee896-7614-46eb-bc6c-2e554aa2be1d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12848,6 +13442,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C52923"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28282160-9343-4fd3-ab2c-ccefa07fe03c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13190,6 +13797,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C269268"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "602d0e03-a2ff-435f-aaff-0ed13ba7e504")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-000057f7ac44/3773a797-077d-4fe3-9755-6cc9b388a283")
 		(sheetname "/single esc 1/")
 		(sheetfile "single_esc.kicad_sch")
@@ -13479,6 +14099,17 @@
 			(uuid "688cb326-bec5-49d2-b166-6c5ce34cb21c")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "custom:R_0402_1005Metric"
 		(layer "F.Cu")
@@ -13673,6 +14304,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C269268"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fad5ab39-d6a1-4ae8-ae12-5ced398c12c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13962,6 +14606,17 @@
 			(uuid "cd7952ac-7684-49d0-a7c3-79004b8b914a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "custom:R_0402_1005Metric"
 		(layer "F.Cu")
@@ -14010,6 +14665,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "489339d2-986c-4b0e-80fd-0da4b2d734de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14384,6 +15052,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C328453"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d3476fe-7f46-46c6-bc77-c76babcb6e91")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14906,6 +15587,17 @@
 			(uuid "695fecf2-e007-4d5b-8081-3c182cc8451c")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "custom:C_0603_CUSTOM"
 		(layer "F.Cu")
@@ -14955,6 +15647,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C96446"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d21c00bc-21fa-417f-95f8-95602de167b3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15161,6 +15866,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7196e6f2-b656-4dd1-b816-f3229d8731fd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C304155"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "32b6751a-b5ec-40d2-9386-48c65e44c73f")
 			(effects
 				(font
 					(size 1 1)
@@ -15438,6 +16156,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C328453"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19406872-f81c-470e-995a-ed4050701318")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15960,6 +16691,17 @@
 			(uuid "894423eb-b504-4b80-a8c2-724e6a0f9329")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "custom:R_0402_1005Metric"
 		(layer "F.Cu")
@@ -16008,6 +16750,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e547cf91-3269-4092-9551-ab09e22e5b4a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16159,6 +16914,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d536f85f-34d8-4be9-aa6f-c37d2db397ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057fb3af9/93812b0c-5225-4549-b8d7-efd889bcd1f3")
 		(sheetname "/single esc 4/")
@@ -16304,6 +17072,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e451980b-0da8-4b23-8d8a-0897d23fb346")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16603,6 +17384,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2432fef0-376c-4243-b867-58c208d6ef36")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057fb3aac/986ce938-8ac6-4f50-85f3-5bf3d55c7d6d")
 		(sheetname "/single esc 3/")
@@ -16748,6 +17542,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30416400-f5d5-47c8-9e23-8212641a18f1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16897,6 +17704,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C96446"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6814c11-13a6-43f5-ac34-5dcb8098a82b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -17091,6 +17911,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C52923"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b809c04-f159-461c-bb47-18e216d17dbb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -17452,6 +18285,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C304155"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c5a41f4-f944-4737-b9ec-d655d6d30b5c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-000057f7ac44/98445e28-b945-4f58-92de-cbdf59dd9cae")
 		(sheetname "/single esc 1/")
 		(sheetfile "single_esc.kicad_sch")
@@ -17722,6 +18568,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C269268"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52e92350-2151-49a1-b1d7-2b6428ac973f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18014,6 +18873,17 @@
 			(uuid "d8781d46-5a8b-4de9-aca8-384f66ff3247")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "custom:C_0402_CUSTOM"
 		(layer "F.Cu")
@@ -18063,6 +18933,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C52923"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b203fb88-d908-4c87-8ffa-fe85829f2788")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18269,6 +19152,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3a9c74c8-808a-487a-a2da-f6a1b27dd653")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C304155"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4cfa6fb2-6933-4024-b63b-96db7bece434")
 			(effects
 				(font
 					(size 1 1)
@@ -18995,6 +19891,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a17111c-e661-45e6-8a39-d168d7dfe04c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057fb3aac/90383728-cab7-4ec4-b7a4-464d5df25fc2")
 		(sheetname "/single esc 3/")
@@ -19153,6 +20062,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1177e641-6907-4a45-b279-edf1597d4ce1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C304155"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6bad36f5-ce9d-4f93-8477-354aac61e9d1")
 			(effects
 				(font
 					(size 1 1)
@@ -19433,6 +20355,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C52923"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78ed624f-3524-41b1-83ca-61b90631c872")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19925,6 +20860,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07c272e5-45e9-4025-933c-f8371402b831")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7b0c0/a2786ebd-d7cc-4e07-8684-1ee0eabe7a5a")
 		(sheetname "/single esc 2/")
@@ -20221,6 +21169,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1bbf487b-58bf-4453-b03f-eff4aa535795")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7ac44/93812b0c-5225-4549-b8d7-efd889bcd1f3")
 		(sheetname "/single esc 1/")
@@ -20364,6 +21325,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C269268"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d242cff-a7ec-4ee6-8e19-bec5c6d9edfe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -20653,6 +21627,17 @@
 			(uuid "9415a1e6-0a61-4cf1-87af-c0ee48e364e7")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "custom:QFN20"
 		(layer "B.Cu")
@@ -20704,6 +21689,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC Part" "C406735"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f8ccae49-f3d0-4cf3-92df-70d6d5bfd47d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(path "/00000000-0000-0000-0000-000057f7b0c0/00000000-0000-0000-0000-000057f76060")
@@ -21031,6 +22030,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC Part" "C406735"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5d26b0f8-bb3b-453f-90f7-6d3f60fa65ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(path "/00000000-0000-0000-0000-000057fb3aac/00000000-0000-0000-0000-000057f76060")
@@ -22579,6 +23592,20 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25879"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e5c0e017-308f-41f4-b44c-3a5a3a4509f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7ac44/00000000-0000-0000-0000-000058adfdda")
 		(sheetname "/single esc 1/")
@@ -22773,6 +23800,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC Part" "C25879"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "151aae2b-38fb-46fa-b24b-1782aeb5e002")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "R_* Resistor_*")
@@ -22971,6 +24012,20 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25879"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a4924d45-4f3c-4861-b857-63501068d143")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7ac44/00000000-0000-0000-0000-000058adff04")
 		(sheetname "/single esc 1/")
@@ -23165,6 +24220,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC Part" "C25879"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8e3447f6-89db-4d85-ab27-2a4ef67baa84")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "R_* Resistor_*")
@@ -23363,6 +24432,20 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25879"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "27c55803-7919-4131-96cc-8b0128f48e25")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057fb3af9/00000000-0000-0000-0000-000058adfe8a")
 		(sheetname "/single esc 4/")
@@ -23557,6 +24640,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC Part" "C25879"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "aa17c52e-f712-4744-a04c-b4c55340d638")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "R_* Resistor_*")
@@ -23755,6 +24852,20 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d894065d-9427-488e-b8d6-f6724789c674")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7ac44/00000000-0000-0000-0000-000057f788ee")
 		(sheetname "/single esc 1/")
@@ -23949,6 +25060,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3f0331c2-adc9-4448-8caf-33cb263f03a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "R_* Resistor_*")
@@ -24147,6 +25272,20 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d87e76cc-2393-4088-b222-e7b7763c0fbf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7ac44/00000000-0000-0000-0000-000057f788f4")
 		(sheetname "/single esc 1/")
@@ -24341,6 +25480,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f4d3afa0-8017-45ac-b49a-d78555d3e5a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "R_* Resistor_*")
@@ -24539,6 +25692,20 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "df51164f-75d5-4bc2-86bd-edff7390282a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7ac44/00000000-0000-0000-0000-000057f788fa")
 		(sheetname "/single esc 1/")
@@ -24733,6 +25900,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9fd4053a-3e1d-4238-9ac4-33a52fd1d8bd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "R_* Resistor_*")
@@ -24931,6 +26112,20 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "73e4384c-ba11-426f-88b8-9ba72d3ab0ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057fb3af9/00000000-0000-0000-0000-000057f788ee")
 		(sheetname "/single esc 4/")
@@ -25125,6 +26320,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "424f4d42-1f32-4b36-b10d-efc35f04e380")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "R_* Resistor_*")
@@ -25323,6 +26532,20 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "359886f6-0241-4b92-86d7-3a8be024989c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057fb3af9/00000000-0000-0000-0000-000057f788f4")
 		(sheetname "/single esc 4/")
@@ -25517,6 +26740,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5246fa47-b90b-47ca-8e47-19476c520b79")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "R_* Resistor_*")
@@ -25715,6 +26952,20 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b6c80185-ca56-4555-b172-f60d6bfd5b4d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057fb3af9/00000000-0000-0000-0000-000057f788fa")
 		(sheetname "/single esc 4/")
@@ -25909,6 +27160,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "49620c50-801c-4619-b14b-bf814ff6891d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "R_* Resistor_*")
@@ -26107,6 +27372,20 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C96446"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4f1bfb29-3b2b-4b2e-bfff-6e6eef3c83ff")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C? C_????_* C_???? SMD*_c Capacitor*")
 		(path "/00000000-0000-0000-0000-000057f7b0c0/00000000-0000-0000-0000-000057f796eb")
 		(sheetname "/single esc 2/")
@@ -26301,6 +27580,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC Part" "C96446"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a43df176-4061-42bb-b619-4e71d890e54b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "C? C_????_* C_???? SMD*_c Capacitor*")
@@ -26499,6 +27792,20 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C96446"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "94494470-04f1-4db6-8286-36425539e0c7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C? C_????_* C_???? SMD*_c Capacitor*")
 		(path "/00000000-0000-0000-0000-000057f7b0c0/00000000-0000-0000-0000-000058ad947f")
 		(sheetname "/single esc 2/")
@@ -26693,6 +28000,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC Part" "C96446"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f1741f92-4f18-48ca-841e-0c81126d7812")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "C? C_????_* C_???? SMD*_c Capacitor*")
@@ -26891,6 +28212,20 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C96446"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c33c4621-6711-49b4-ace6-e786653a4ddf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C? C_????_* C_???? SMD*_c Capacitor*")
 		(path "/00000000-0000-0000-0000-000057fb3aac/00000000-0000-0000-0000-000058ad934b")
 		(sheetname "/single esc 3/")
@@ -27085,6 +28420,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC Part" "C96446"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "efe77845-4c00-4b00-ab10-2582b1286bbf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "C? C_????_* C_???? SMD*_c Capacitor*")
@@ -27283,6 +28632,20 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C96446"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c760b0b5-ad4b-4423-a7cd-56dc7724a7a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C? C_????_* C_???? SMD*_c Capacitor*")
 		(path "/00000000-0000-0000-0000-000057fcb86e")
 		(sheetname "/")
@@ -27479,6 +28842,20 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C11702"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1f09ae0f-a21a-4b37-80f5-1af7ad9684f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7b0c0/00000000-0000-0000-0000-000058afe090")
 		(sheetname "/single esc 2/")
@@ -27673,6 +29050,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC Part" "C11702"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "25cdd1fe-b2f3-45f6-92ab-15f2726da372")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "R_* Resistor_*")
@@ -28171,6 +29562,20 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C307331"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e3f96537-1ba4-4319-ad91-be2710e88514")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-000058af50dd")
 		(sheetname "/")
@@ -28363,6 +29768,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC Part" "C307331"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2251df72-3e24-46ac-b46c-171a6ffdfe74")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "C? C_????_* C_???? SMD*_c Capacitor*")
@@ -28559,6 +29978,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC Part" "C307331"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4efaa86e-6496-496e-aaa6-2b2c4cdb0228")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "C? C_????_* C_???? SMD*_c Capacitor*")
@@ -28926,6 +30359,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C304155"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "aa97b262-eb61-4ec7-a5b9-f6e47f92326e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/00000000-0000-0000-0000-000057fb3aac/5fea832c-d745-4b67-be57-64c3774c791e")
 		(sheetname "/single esc 3/")
 		(sheetfile "single_esc.kicad_sch")
@@ -29206,6 +30653,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c58671a5-1b14-45a2-a29e-2ea19ec84afc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057fb3af9/db10356d-9e41-49ba-b0fd-9d280928be70")
 		(sheetname "/single esc 4/")
@@ -29359,6 +30820,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "622a0beb-bf77-441c-8a7f-712e55c1b804")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7ac44/a2786ebd-d7cc-4e07-8684-1ee0eabe7a5a")
 		(sheetname "/single esc 1/")
@@ -29506,6 +30981,20 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C328453"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bd8edb8a-db8f-4e4e-8b88-505470bc6de0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -30029,6 +31518,17 @@
 			(uuid "551ac42d-b80b-474b-bd19-2606fd1e7ff8")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "custom:R_0402_1005Metric"
 		(layer "B.Cu")
@@ -30080,6 +31580,20 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b75ccd58-528a-48e4-83da-1e24e67e92f1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -30237,6 +31751,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a9dd9a41-3d01-4bb9-af49-dbda09ba7eb8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7ac44/986ce938-8ac6-4f50-85f3-5bf3d55c7d6d")
 		(sheetname "/single esc 1/")
@@ -30387,6 +31915,20 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C96446"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2425ae38-4433-4db1-8fec-0f90ea2c3a58")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -30588,6 +32130,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c3cf2639-ef2e-4a25-802d-b26ad2dbbf0d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7ac44/0ccd81d2-9c48-4244-ad57-a663ab0124bc")
 		(sheetname "/single esc 1/")
@@ -30751,6 +32307,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "035b4306-bf21-4fdd-af09-18865cece09e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C304155"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c27b95c5-9697-4070-bc81-6140c3346ff8")
 			(effects
 				(font
 					(size 1 1)
@@ -31039,6 +32609,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "02cce69f-bef7-4928-9712-cdb10d4b9fe0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057fb3af9/986ce938-8ac6-4f50-85f3-5bf3d55c7d6d")
 		(sheetname "/single esc 4/")
@@ -31189,6 +32773,20 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C52923"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9269a186-2bc0-49d3-923e-beda162e4616")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -31387,6 +32985,20 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C52923"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "11513d89-b152-4158-82d6-9aa799fe192a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -31598,6 +33210,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "4afb2684-7aa3-40ca-b07a-6b8e9f79467a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C304155"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2fc290d6-f878-45e7-8dcb-c1a02779a10d")
 			(effects
 				(font
 					(size 1 1)
@@ -32193,6 +33819,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C52923"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "566a2594-da1a-49f6-83c9-8b4fdadb0ae3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C? C_????_* C_???? SMD*_c Capacitor*")
 		(path "/00000000-0000-0000-0000-000057f7ac44/98079e49-4725-4bc4-9e1d-80887b2984be")
 		(sheetname "/single esc 1/")
@@ -32541,6 +34181,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C269268"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "dc3144a8-48a0-4c10-a951-1d68aaa23ca4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/00000000-0000-0000-0000-000057f7b0c0/3773a797-077d-4fe3-9755-6cc9b388a283")
 		(sheetname "/single esc 2/")
 		(sheetfile "single_esc.kicad_sch")
@@ -32828,6 +34482,17 @@
 			(uuid "a448ae70-6404-4f86-8cb1-d163cc457e38")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "custom:R_0402_1005Metric"
 		(layer "B.Cu")
@@ -32879,6 +34544,20 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "dbf567f9-82ce-41f9-9b65-76f704ca7127")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -33360,6 +35039,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C304155"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4eab255a-1a2c-49e6-a831-442e2df008cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/00000000-0000-0000-0000-000057fb3aac/7d640058-730a-4964-bca8-4af2b871db96")
 		(sheetname "/single esc 3/")
 		(sheetfile "single_esc.kicad_sch")
@@ -33641,6 +35334,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C96446"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "12bfbc1c-5296-43e1-b01e-60f2fb374051")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C? C_????_* C_???? SMD*_c Capacitor*")
 		(path "/00000000-0000-0000-0000-000057fb3af9/9adc2e3c-d8c3-445f-a450-e8d3f7eee76f")
 		(sheetname "/single esc 4/")
@@ -33832,6 +35539,20 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C269268"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c40094af-5954-45de-a18a-81c9fe80ae56")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -34123,6 +35844,17 @@
 			(uuid "cbea3d2d-a25c-429d-8877-721dae1993ef")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "custom:D_SOD-323"
 		(layer "B.Cu")
@@ -34188,6 +35920,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "8b9bc204-e32a-42eb-b310-4b03e45c9827")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C304155"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "398da0c9-4c21-45e7-936d-a30da40eac34")
 			(effects
 				(font
 					(size 1 1)
@@ -34470,6 +36216,20 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C328453"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "181cf11b-ddf5-445f-ac83-9443c7138f7a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -34993,6 +36753,17 @@
 			(uuid "ac42e2de-f34a-463c-846b-888f72646368")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "custom:R_0402_1005Metric"
 		(layer "B.Cu")
@@ -35195,6 +36966,20 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C269268"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c505e278-2151-4212-90b1-610226857b29")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -35486,6 +37271,17 @@
 			(uuid "81007789-6cc8-41e4-85be-3340e3dc5590")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "custom:R_0402_1005Metric"
 		(layer "B.Cu")
@@ -35694,6 +37490,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4e5b1db6-7174-48ac-87d3-6ede6d16c166")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057fb3af9/90383728-cab7-4ec4-b7a4-464d5df25fc2")
 		(sheetname "/single esc 4/")
@@ -35843,6 +37653,20 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "37ff0e32-ece9-494d-8ee2-0312e7d951a3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -36151,6 +37975,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C269268"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c7e87779-2384-4675-93db-b2014dc9de7a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/00000000-0000-0000-0000-000057f7b0c0/ba881240-dd9c-4385-bebe-fe1c4b7b1fc1")
 		(sheetname "/single esc 2/")
 		(sheetfile "single_esc.kicad_sch")
@@ -36438,6 +38276,17 @@
 			(uuid "a03ed8df-c216-430b-aa54-525f49a1bb1e")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "custom:R_0402_1005Metric"
 		(layer "B.Cu")
@@ -36646,6 +38495,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7be4a2a6-1738-48fc-a0be-0083d8a2b375")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7ac44/90383728-cab7-4ec4-b7a4-464d5df25fc2")
 		(sheetname "/single esc 1/")
@@ -36809,6 +38672,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "57408ee4-b7eb-4d9a-9d79-13bec617b397")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C304155"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "df893247-5272-4286-8017-bf9d176bc9a7")
 			(effects
 				(font
 					(size 1 1)
@@ -37251,6 +39128,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C52923"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "250e14eb-db1c-437f-8211-aba121011b6f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C? C_????_* C_???? SMD*_c Capacitor*")
 		(path "/00000000-0000-0000-0000-000057fb3af9/d497c926-87a9-40ea-9a08-5205ae0f900f")
 		(sheetname "/single esc 4/")
@@ -37442,6 +39333,20 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C269268"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "94f946cd-03a4-4982-8eb8-a3fd940a297c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -37733,6 +39638,17 @@
 			(uuid "7f2bd3c4-262f-4228-900f-8498b664533b")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "custom:R_0402_1005Metric"
 		(layer "B.Cu")
@@ -37784,6 +39700,20 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6451abbb-53e1-4f87-8b67-a4975d6b5517")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -37938,6 +39868,20 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C52923"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d9bbfbcd-753a-4ba1-b515-857c1564024b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -38445,6 +40389,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b6f578b0-1a15-4db8-bf51-c09639e5b314")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_* Resistor_*")
 		(path "/00000000-0000-0000-0000-000057f7ac44/db10356d-9e41-49ba-b0fd-9d280928be70")
 		(sheetname "/single esc 1/")
@@ -38592,6 +40550,20 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C269268"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "58ce773f-a6f2-4d60-bb64-b2cdb3d6e1e0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -38883,6 +40855,17 @@
 			(uuid "ec7e53c5-fd6a-46c3-bd1f-beb6e8ad035b")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "custom:C_0402_CUSTOM"
 		(layer "B.Cu")
@@ -38935,6 +40918,20 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C52923"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "34f81eba-eccc-4bb8-808d-4e7cb3142acb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
