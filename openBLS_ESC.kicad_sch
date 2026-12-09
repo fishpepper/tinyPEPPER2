@@ -2512,7 +2512,7 @@
 				)
 			)
 		)
-		(property "Value" "AP7375-30W5-7"
+		(property "Value" "AP7375-33W5-7"
 			(at 57.15 39.9796 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2524,6 +2524,17 @@
 		)
 		(property "Footprint" "custom:SOT-23-5"
 			(at 57.15 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5588118"
+			(at 57.15 39.9796 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

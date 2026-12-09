@@ -1,23 +1,15 @@
 ** Drc report for openBLS_ESC.kicad_pcb **
-** Created on 2026-12-08T23:00:07 **
+** Created on 2026-12-08T23:21:25 **
 ** Report includes: Errors, Warnings **
 
-** Found 506 DRC violations **
+** Found 496 DRC violations **
 [pth_inside_courtyard]: PTH inside courtyard
     Local override; error
     @(96.6019 mm, 105.7582 mm): PTH pad 1 [/RC_IN_0] of TP3
     @(97.1451 mm, 104.7000 mm): Footprint D6
 [pth_inside_courtyard]: PTH inside courtyard
     Local override; error
-    @(95.8907 mm, 105.7582 mm): PTH pad 1 [/RC_IN_0] of TP3
-    @(97.1451 mm, 104.7000 mm): Footprint D6
-[pth_inside_courtyard]: PTH inside courtyard
-    Local override; error
     @(96.6019 mm, 114.2418 mm): PTH pad 1 [/RC_IN_3] of TP6
-    @(97.1451 mm, 115.3000 mm): Footprint D12
-[pth_inside_courtyard]: PTH inside courtyard
-    Local override; error
-    @(95.8907 mm, 114.2418 mm): PTH pad 1 [/RC_IN_3] of TP6
     @(97.1451 mm, 115.3000 mm): Footprint D12
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
@@ -469,14 +461,6 @@
     @(121.0000 mm, 123.6100 mm): Pad 2 [GND] of R63 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(101.5400 mm, 102.3500 mm): Pad 5 [unconnected-(U5-NC-Pad5)] of U5 on F.Cu
-    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(100.8500 mm, 101.1600 mm): Pad 7 [unconnected-(U5-NC-Pad7)] of U5 on F.Cu
-    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
     @(100.3500 mm, 101.1600 mm): Pad 8 [unconnected-(U5-NC-Pad8)] of U5 on F.Cu
     @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
@@ -495,37 +479,49 @@
     Rule: board setup solder mask min width; error
     @(98.3500 mm, 101.1600 mm): Pad 12 [/single esc 2/PHASE_A_0] of U5 on F.Cu
     @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(97.6600 mm, 101.8500 mm): Pad 13 [Net-(U5-HO3)] of U5 on F.Cu
+    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(97.6600 mm, 102.3500 mm): Pad 14 [Net-(D4-K)] of U5 on F.Cu
+    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
 [solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(118.4600 mm, 104.3500 mm): Pad 1 [Net-(U2-P1.4)] of U3 on B.Cu
     @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(97.6600 mm, 101.8500 mm): Pad 13 [Net-(U5-HO3)] of U5 on F.Cu
+    @(97.6600 mm, 102.8500 mm): Pad 15 [/single esc 2/PHASE_B_0] of U5 on F.Cu
     @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
 [solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(118.4600 mm, 103.8500 mm): Pad 2 [Net-(U2-P1.2)] of U3 on B.Cu
     @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(97.6600 mm, 102.3500 mm): Pad 14 [Net-(D4-K)] of U5 on F.Cu
-    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(97.6600 mm, 102.8500 mm): Pad 15 [/single esc 2/PHASE_B_0] of U5 on F.Cu
-    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
 [solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(118.4600 mm, 103.3500 mm): Pad 3 [Net-(U2-P1.0)] of U3 on B.Cu
     @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(97.6600 mm, 103.3500 mm): Pad 16 [Net-(U5-HO2)] of U5 on F.Cu
+    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(97.6600 mm, 103.8500 mm): Pad 17 [Net-(D5-K)] of U5 on F.Cu
+    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
 [solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(118.4600 mm, 102.8500 mm): Pad 4 [Net-(U3-VCC)] of U3 on B.Cu
     @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(97.6600 mm, 103.3500 mm): Pad 16 [Net-(U5-HO2)] of U5 on F.Cu
+    @(97.6600 mm, 104.3500 mm): Pad 18 [/single esc 2/PHASE_C_0] of U5 on F.Cu
+    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(98.3500 mm, 105.0400 mm): Pad 19 [Net-(U5-HO1)] of U5 on F.Cu
     @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
 [solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
@@ -533,11 +529,7 @@
     @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(97.6600 mm, 103.8500 mm): Pad 17 [Net-(D5-K)] of U5 on F.Cu
-    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(97.6600 mm, 104.3500 mm): Pad 18 [/single esc 2/PHASE_C_0] of U5 on F.Cu
+    @(98.8500 mm, 105.0400 mm): Pad 20 [Net-(D6-K)] of U5 on F.Cu
     @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
 [solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
@@ -545,48 +537,32 @@
     @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(98.3500 mm, 105.0400 mm): Pad 19 [Net-(U5-HO1)] of U5 on F.Cu
-    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(98.8500 mm, 105.0400 mm): Pad 20 [Net-(D6-K)] of U5 on F.Cu
+    @(99.3500 mm, 105.0400 mm): Pad 21 [unconnected-(U5-NC-Pad21)] of U5 on F.Cu
     @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
 [solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(119.6500 mm, 101.1600 mm): Pad 8 [unconnected-(U3-NC-Pad8)] of U3 on B.Cu
     @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(99.3500 mm, 105.0400 mm): Pad 21 [unconnected-(U5-NC-Pad21)] of U5 on F.Cu
-    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
+    @(120.1500 mm, 101.1600 mm): Pad 9 [Net-(U3-LO3)] of U3 on B.Cu
+    @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(120.6500 mm, 101.1600 mm): Pad 10 [Net-(U3-LO2)] of U3 on B.Cu
+    @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(99.8500 mm, 105.0400 mm): Pad 22 [Net-(U4-P1.5)] of U5 on F.Cu
     @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
 [solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(120.1500 mm, 101.1600 mm): Pad 9 [Net-(U3-LO3)] of U3 on B.Cu
+    @(121.1500 mm, 101.1600 mm): Pad 11 [Net-(U3-LO1)] of U3 on B.Cu
     @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(100.3500 mm, 105.0400 mm): Pad 23 [Net-(U4-P1.3)] of U5 on F.Cu
     @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(120.6500 mm, 101.1600 mm): Pad 10 [Net-(U3-LO2)] of U3 on B.Cu
-    @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(121.1500 mm, 101.1600 mm): Pad 11 [Net-(U3-LO1)] of U3 on B.Cu
-    @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(100.8500 mm, 105.0400 mm): Pad 24 [Net-(U4-P1.1)] of U5 on F.Cu
-    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
-    @(101.5400 mm, 104.3500 mm): Pad 1 [Net-(U4-P1.4)] of U5 on F.Cu
 [solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(121.6500 mm, 101.1600 mm): Pad 12 [/single esc 1/PHASE_A_0] of U3 on B.Cu
@@ -595,14 +571,22 @@
     Rule: board setup solder mask min width; error
     @(122.3400 mm, 101.8500 mm): Pad 13 [Net-(U3-HO3)] of U3 on B.Cu
     @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
-    @(101.5400 mm, 103.8500 mm): Pad 2 [Net-(U4-P1.2)] of U5 on F.Cu
 [solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(122.3400 mm, 102.3500 mm): Pad 14 [Net-(D1-K)] of U3 on B.Cu
     @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(122.3400 mm, 102.8500 mm): Pad 15 [/single esc 1/PHASE_B_0] of U3 on B.Cu
+    @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(100.8500 mm, 105.0400 mm): Pad 24 [Net-(U4-P1.1)] of U5 on F.Cu
+    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
+    @(101.5400 mm, 103.8500 mm): Pad 2 [Net-(U4-P1.2)] of U5 on F.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
@@ -611,9 +595,37 @@
     Rule: board setup solder mask min width; error
     @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
     @(101.5400 mm, 102.8500 mm): Pad 4 [Net-(U5-VCC)] of U5 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
+    @(101.5400 mm, 102.3500 mm): Pad 5 [unconnected-(U5-NC-Pad5)] of U5 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
+    @(100.8500 mm, 101.1600 mm): Pad 7 [unconnected-(U5-NC-Pad7)] of U5 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(99.6000 mm, 103.1000 mm): Pad 25 [GND] of U5 on F.Cu
+    @(101.5400 mm, 104.3500 mm): Pad 1 [Net-(U4-P1.4)] of U5 on F.Cu
 [solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(122.3400 mm, 102.8500 mm): Pad 15 [/single esc 1/PHASE_B_0] of U3 on B.Cu
+    @(122.3400 mm, 103.3500 mm): Pad 16 [Net-(U3-HO2)] of U3 on B.Cu
+    @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(122.3400 mm, 103.8500 mm): Pad 17 [Net-(D2-K)] of U3 on B.Cu
+    @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(122.3400 mm, 104.3500 mm): Pad 18 [/single esc 1/PHASE_C_0] of U3 on B.Cu
+    @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(121.6500 mm, 105.0400 mm): Pad 19 [Net-(U3-HO1)] of U3 on B.Cu
+    @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(121.1500 mm, 105.0400 mm): Pad 20 [Net-(D3-K)] of U3 on B.Cu
     @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
@@ -623,22 +635,10 @@
     Rule: board setup solder mask min width; error
     @(118.4600 mm, 116.1500 mm): Pad 2 [Net-(U6-P1.2)] of U7 on F.Cu
     @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(122.3400 mm, 103.3500 mm): Pad 16 [Net-(U3-HO2)] of U3 on B.Cu
-    @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(122.3400 mm, 103.8500 mm): Pad 17 [Net-(D2-K)] of U3 on B.Cu
-    @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(118.4600 mm, 116.6500 mm): Pad 3 [Net-(U6-P1.0)] of U7 on F.Cu
     @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(122.3400 mm, 104.3500 mm): Pad 18 [/single esc 1/PHASE_C_0] of U3 on B.Cu
-    @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(118.4600 mm, 117.1500 mm): Pad 4 [Net-(U7-VCC)] of U7 on F.Cu
@@ -649,132 +649,84 @@
     @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
 [solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(121.6500 mm, 105.0400 mm): Pad 19 [Net-(U3-HO1)] of U3 on B.Cu
+    @(120.6500 mm, 105.0400 mm): Pad 21 [unconnected-(U3-NC-Pad21)] of U3 on B.Cu
     @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(119.1500 mm, 118.8400 mm): Pad 7 [unconnected-(U7-NC-Pad7)] of U7 on F.Cu
     @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(120.1500 mm, 105.0400 mm): Pad 22 [Net-(U2-P1.5)] of U3 on B.Cu
+    @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(119.6500 mm, 118.8400 mm): Pad 8 [unconnected-(U7-NC-Pad8)] of U7 on F.Cu
     @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
 [solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(101.5400 mm, 115.6500 mm): Pad 1 [Net-(U8-P1.4)] of U9 on B.Cu
-    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(101.5400 mm, 116.1500 mm): Pad 2 [Net-(U8-P1.2)] of U9 on B.Cu
-    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(120.1500 mm, 118.8400 mm): Pad 9 [Net-(U7-LO3)] of U7 on F.Cu
-    @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(101.5400 mm, 116.6500 mm): Pad 3 [Net-(U8-P1.0)] of U9 on B.Cu
-    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(121.1500 mm, 105.0400 mm): Pad 20 [Net-(D3-K)] of U3 on B.Cu
-    @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(120.6500 mm, 118.8400 mm): Pad 10 [Net-(U7-LO2)] of U7 on F.Cu
-    @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(120.6500 mm, 105.0400 mm): Pad 21 [unconnected-(U3-NC-Pad21)] of U3 on B.Cu
-    @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(121.1500 mm, 118.8400 mm): Pad 11 [Net-(U7-LO1)] of U7 on F.Cu
-    @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(120.1500 mm, 105.0400 mm): Pad 22 [Net-(U2-P1.5)] of U3 on B.Cu
-    @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(101.5400 mm, 117.1500 mm): Pad 4 [Net-(U9-VCC)] of U9 on B.Cu
-    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
     @(119.6500 mm, 105.0400 mm): Pad 23 [Net-(U2-P1.3)] of U3 on B.Cu
     @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(121.6500 mm, 118.8400 mm): Pad 12 [/single esc 3/PHASE_A_0] of U7 on F.Cu
-    @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(101.5400 mm, 117.6500 mm): Pad 5 [unconnected-(U9-NC-Pad5)] of U9 on B.Cu
-    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(100.8500 mm, 118.8400 mm): Pad 7 [unconnected-(U9-NC-Pad7)] of U9 on B.Cu
-    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(100.3500 mm, 118.8400 mm): Pad 8 [unconnected-(U9-NC-Pad8)] of U9 on B.Cu
-    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
 [solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(119.1500 mm, 105.0400 mm): Pad 24 [Net-(U2-P1.1)] of U3 on B.Cu
     @(120.4000 mm, 103.1000 mm): Pad 25 [GND] of U3 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
+    @(120.1500 mm, 118.8400 mm): Pad 9 [Net-(U7-LO3)] of U7 on F.Cu
+    @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(120.6500 mm, 118.8400 mm): Pad 10 [Net-(U7-LO2)] of U7 on F.Cu
+    @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(121.1500 mm, 118.8400 mm): Pad 11 [Net-(U7-LO1)] of U7 on F.Cu
+    @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(121.6500 mm, 118.8400 mm): Pad 12 [/single esc 3/PHASE_A_0] of U7 on F.Cu
+    @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
     @(122.3400 mm, 118.1500 mm): Pad 13 [Net-(U7-HO3)] of U7 on F.Cu
     @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(99.8500 mm, 118.8400 mm): Pad 9 [Net-(U9-LO3)] of U9 on B.Cu
-    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(122.3400 mm, 117.6500 mm): Pad 14 [Net-(D7-K)] of U7 on F.Cu
     @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(99.3500 mm, 118.8400 mm): Pad 10 [Net-(U9-LO2)] of U9 on B.Cu
-    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(122.3400 mm, 117.1500 mm): Pad 15 [/single esc 3/PHASE_B_0] of U7 on F.Cu
     @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(101.5400 mm, 115.6500 mm): Pad 1 [Net-(U8-P1.4)] of U9 on B.Cu
+    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(122.3400 mm, 116.6500 mm): Pad 16 [Net-(U7-HO2)] of U7 on F.Cu
     @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
 [solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(98.8500 mm, 118.8400 mm): Pad 11 [Net-(U9-LO1)] of U9 on B.Cu
+    @(101.5400 mm, 116.1500 mm): Pad 2 [Net-(U8-P1.2)] of U9 on B.Cu
     @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(122.3400 mm, 116.1500 mm): Pad 17 [Net-(D8-K)] of U7 on F.Cu
     @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(101.5400 mm, 116.6500 mm): Pad 3 [Net-(U8-P1.0)] of U9 on B.Cu
+    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(122.3400 mm, 115.6500 mm): Pad 18 [/single esc 3/PHASE_C_0] of U7 on F.Cu
     @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(98.3500 mm, 118.8400 mm): Pad 12 [/single esc 4/PHASE_A_0] of U9 on B.Cu
-    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(97.6600 mm, 118.1500 mm): Pad 13 [Net-(U9-HO3)] of U9 on B.Cu
-    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(121.6500 mm, 114.9600 mm): Pad 19 [Net-(U7-HO1)] of U7 on F.Cu
     @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(97.6600 mm, 117.6500 mm): Pad 14 [Net-(D10-K)] of U9 on B.Cu
-    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(121.1500 mm, 114.9600 mm): Pad 20 [Net-(D9-K)] of U7 on F.Cu
@@ -785,28 +737,68 @@
     @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
 [solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(97.6600 mm, 117.1500 mm): Pad 15 [/single esc 4/PHASE_B_0] of U9 on B.Cu
+    @(101.5400 mm, 117.1500 mm): Pad 4 [Net-(U9-VCC)] of U9 on B.Cu
+    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(101.5400 mm, 117.6500 mm): Pad 5 [unconnected-(U9-NC-Pad5)] of U9 on B.Cu
     @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(120.1500 mm, 114.9600 mm): Pad 22 [Net-(U6-P1.5)] of U7 on F.Cu
     @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
-[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(97.6600 mm, 116.6500 mm): Pad 16 [Net-(U9-HO2)] of U9 on B.Cu
-    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(119.6500 mm, 114.9600 mm): Pad 23 [Net-(U6-P1.3)] of U7 on F.Cu
     @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
 [solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(97.6600 mm, 116.1500 mm): Pad 17 [Net-(D11-K)] of U9 on B.Cu
+    @(100.8500 mm, 118.8400 mm): Pad 7 [unconnected-(U9-NC-Pad7)] of U9 on B.Cu
     @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(119.1500 mm, 114.9600 mm): Pad 24 [Net-(U6-P1.1)] of U7 on F.Cu
     @(120.4000 mm, 116.9000 mm): Pad 25 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(100.3500 mm, 118.8400 mm): Pad 8 [unconnected-(U9-NC-Pad8)] of U9 on B.Cu
+    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(99.8500 mm, 118.8400 mm): Pad 9 [Net-(U9-LO3)] of U9 on B.Cu
+    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(99.3500 mm, 118.8400 mm): Pad 10 [Net-(U9-LO2)] of U9 on B.Cu
+    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(98.8500 mm, 118.8400 mm): Pad 11 [Net-(U9-LO1)] of U9 on B.Cu
+    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(98.3500 mm, 118.8400 mm): Pad 12 [/single esc 4/PHASE_A_0] of U9 on B.Cu
+    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(97.6600 mm, 118.1500 mm): Pad 13 [Net-(U9-HO3)] of U9 on B.Cu
+    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(97.6600 mm, 117.6500 mm): Pad 14 [Net-(D10-K)] of U9 on B.Cu
+    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(97.6600 mm, 117.1500 mm): Pad 15 [/single esc 4/PHASE_B_0] of U9 on B.Cu
+    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(97.6600 mm, 116.6500 mm): Pad 16 [Net-(U9-HO2)] of U9 on B.Cu
+    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(97.6600 mm, 116.1500 mm): Pad 17 [Net-(D11-K)] of U9 on B.Cu
+    @(99.6000 mm, 116.9000 mm): Pad 25 [GND] of U9 on B.Cu
 [solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(97.6600 mm, 115.6500 mm): Pad 18 [/single esc 4/PHASE_C_0] of U9 on B.Cu
@@ -859,38 +851,6 @@
     Rule: board setup constraints silk; warning
     @(97.2500 mm, 122.7500 mm): Circle on Edge.Cuts
     @(98.2800 mm, 121.0000 mm): Reference field of R81
-[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.1604 mm)
-    Rule: board setup constraints; warning
-    @(95.8907 mm, 106.6218 mm): PTH pad 1 [/RC_IN_0] of TP3
-    @(95.2049 mm, 106.1900 mm): PTH pad 1 [/RC_IN_0] of TP3
-[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.1604 mm)
-    Rule: board setup constraints; warning
-    @(95.8907 mm, 105.7582 mm): PTH pad 1 [/RC_IN_0] of TP3
-    @(95.2049 mm, 106.1900 mm): PTH pad 1 [/RC_IN_0] of TP3
-[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.1604 mm)
-    Rule: board setup constraints; warning
-    @(95.2049 mm, 108.7300 mm): PTH pad 1 [/RC_IN_1] of TP4
-    @(95.8907 mm, 109.1618 mm): PTH pad 1 [/RC_IN_1] of TP4
-[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.1604 mm)
-    Rule: board setup constraints; warning
-    @(95.2049 mm, 108.7300 mm): PTH pad 1 [/RC_IN_1] of TP4
-    @(95.8907 mm, 108.2982 mm): PTH pad 1 [/RC_IN_1] of TP4
-[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.1604 mm)
-    Rule: board setup constraints; warning
-    @(95.8907 mm, 111.7018 mm): PTH pad 1 [/RC_IN_2] of TP5
-    @(95.2049 mm, 111.2700 mm): PTH pad 1 [/RC_IN_2] of TP5
-[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.1604 mm)
-    Rule: board setup constraints; warning
-    @(95.8907 mm, 110.8382 mm): PTH pad 1 [/RC_IN_2] of TP5
-    @(95.2049 mm, 111.2700 mm): PTH pad 1 [/RC_IN_2] of TP5
-[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.1604 mm)
-    Rule: board setup constraints; warning
-    @(95.2049 mm, 113.8100 mm): PTH pad 1 [/RC_IN_3] of TP6
-    @(95.8907 mm, 114.2418 mm): PTH pad 1 [/RC_IN_3] of TP6
-[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.1604 mm)
-    Rule: board setup constraints; warning
-    @(95.2049 mm, 113.8100 mm): PTH pad 1 [/RC_IN_3] of TP6
-    @(95.8907 mm, 113.3782 mm): PTH pad 1 [/RC_IN_3] of TP6
 [lib_footprint_mismatch]: Footprint 'TP_POWER_PAD_DOUBLESIDED' does not match copy in library 'custom'
     Local override; warning
     @(96.1701 mm, 106.1900 mm): Footprint TP3
@@ -1084,6 +1044,10 @@
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(107.3070 mm, 115.7865 mm): Segment of U8 on F.Silkscreen
+    @(107.2570 mm, 114.5365 mm): Pad 18 [Net-(BL_TX4-~)] of U8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(107.3070 mm, 115.7865 mm): Segment of U8 on F.Silkscreen
     @(107.2570 mm, 114.0365 mm): Pad 19 [Net-(U8-P0.3)] of U8 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
@@ -1093,10 +1057,6 @@
     Local override; warning
     @(107.3070 mm, 115.7865 mm): Segment of U8 on F.Silkscreen
     @(107.2570 mm, 115.0365 mm): Pad 17 [Net-(U8-P0.5)] of U8 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(107.3070 mm, 115.7865 mm): Segment of U8 on F.Silkscreen
-    @(107.2570 mm, 114.5365 mm): Pad 18 [Net-(BL_TX4-~)] of U8 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(109.4049 mm, 114.6944 mm): PCB text 'openBLS_ESC' on F.Silkscreen
@@ -1220,15 +1180,11 @@
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(98.7551 mm, 114.4500 mm): Segment of D12 on F.Silkscreen
-    @(96.1701 mm, 113.8100 mm): Pad 1 [/RC_IN_3] of TP6 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(98.7551 mm, 114.4500 mm): Segment of D12 on F.Silkscreen
     @(96.6019 mm, 114.2418 mm): PTH pad 1 [/RC_IN_3] of TP6
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(98.7551 mm, 114.4500 mm): Segment of D12 on F.Silkscreen
-    @(95.8907 mm, 114.2418 mm): PTH pad 1 [/RC_IN_3] of TP6
+    @(96.1701 mm, 113.8100 mm): Pad 1 [/RC_IN_3] of TP6 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(96.9000 mm, 119.7800 mm): Reference field of R78
@@ -1256,14 +1212,6 @@
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(104.3070 mm, 115.7865 mm): Segment of U8 on F.Silkscreen
-    @(106.0570 mm, 115.7365 mm): Pad 14 [Net-(U8-P1.0)] of U8 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(104.3070 mm, 115.7865 mm): Segment of U8 on F.Silkscreen
-    @(106.5570 mm, 115.7365 mm): Pad 15 [unconnected-(U8-P0.7-Pad15)] of U8 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(104.3070 mm, 115.7865 mm): Segment of U8 on F.Silkscreen
     @(104.3570 mm, 115.7365 mm): Pad 11 [Net-(U8-P1.2)] of U8 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
@@ -1273,6 +1221,14 @@
     Local override; warning
     @(104.3070 mm, 115.7865 mm): Segment of U8 on F.Silkscreen
     @(105.5570 mm, 115.7365 mm): Pad 13 [Net-(U8-P1.1)] of U8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(104.3070 mm, 115.7865 mm): Segment of U8 on F.Silkscreen
+    @(106.0570 mm, 115.7365 mm): Pad 14 [Net-(U8-P1.0)] of U8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(104.3070 mm, 115.7865 mm): Segment of U8 on F.Silkscreen
+    @(106.5570 mm, 115.7365 mm): Pad 15 [unconnected-(U8-P0.7-Pad15)] of U8 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(104.3070 mm, 115.7865 mm): Segment of U8 on F.Silkscreen
@@ -1504,11 +1460,11 @@
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(101.9251 mm, 105.0114 mm): Reference field of R27
-    @(101.5400 mm, 104.3500 mm): Pad 1 [Net-(U4-P1.4)] of U5 on F.Cu
+    @(101.5400 mm, 103.8500 mm): Pad 2 [Net-(U4-P1.2)] of U5 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(101.9251 mm, 105.0114 mm): Reference field of R27
-    @(101.5400 mm, 103.8500 mm): Pad 2 [Net-(U4-P1.2)] of U5 on F.Cu
+    @(101.5400 mm, 104.3500 mm): Pad 1 [Net-(U4-P1.4)] of U5 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(96.9500 mm, 100.4700 mm): Reference field of R36
@@ -1720,14 +1676,6 @@
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(112.6930 mm, 112.7865 mm): Segment of U6 on B.Silkscreen
-    @(114.9430 mm, 112.8365 mm): Pad 5 [/single esc 3/C2CK_0] of U6 on B.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(112.6930 mm, 112.7865 mm): Segment of U6 on B.Silkscreen
-    @(115.6430 mm, 112.8365 mm): Pad 6 [/single esc 3/C2D_0] of U6 on B.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(112.6930 mm, 112.7865 mm): Segment of U6 on B.Silkscreen
     @(112.7430 mm, 112.8365 mm): Pad 1 [Net-(U6-P0.1)] of U6 on B.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
@@ -1743,20 +1691,12 @@
     @(114.4430 mm, 112.8365 mm): Pad 4 [/single esc 1/3V3] of U6 on B.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(112.6930 mm, 115.7865 mm): Segment of U6 on B.Silkscreen
-    @(112.7430 mm, 115.0365 mm): Pad 17 [Net-(U6-P0.5)] of U6 on B.Cu
+    @(112.6930 mm, 112.7865 mm): Segment of U6 on B.Silkscreen
+    @(114.9430 mm, 112.8365 mm): Pad 5 [/single esc 3/C2CK_0] of U6 on B.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(112.6930 mm, 115.7865 mm): Segment of U6 on B.Silkscreen
-    @(112.7430 mm, 114.0365 mm): Pad 19 [Net-(U6-P0.3)] of U6 on B.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(112.6930 mm, 115.7865 mm): Segment of U6 on B.Silkscreen
-    @(112.7430 mm, 115.7365 mm): Pad 16 [unconnected-(U6-P0.6-Pad16)] of U6 on B.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(112.6930 mm, 115.7865 mm): Segment of U6 on B.Silkscreen
-    @(112.7430 mm, 114.5365 mm): Pad 18 [Net-(BL_TX3-~)] of U6 on B.Cu
+    @(112.6930 mm, 112.7865 mm): Segment of U6 on B.Silkscreen
+    @(115.6430 mm, 112.8365 mm): Pad 6 [/single esc 3/C2D_0] of U6 on B.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(112.6930 mm, 115.7865 mm): Segment of U6 on B.Silkscreen
@@ -1767,12 +1707,28 @@
     @(112.7430 mm, 113.5365 mm): Pad 20 [Net-(U6-P0.2)] of U6 on B.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(115.6930 mm, 115.7865 mm): Segment of U6 on B.Silkscreen
-    @(115.6430 mm, 115.7365 mm): Pad 11 [Net-(U6-P1.2)] of U6 on B.Cu
+    @(112.6930 mm, 115.7865 mm): Segment of U6 on B.Silkscreen
+    @(112.7430 mm, 115.7365 mm): Pad 16 [unconnected-(U6-P0.6-Pad16)] of U6 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(112.6930 mm, 115.7865 mm): Segment of U6 on B.Silkscreen
+    @(112.7430 mm, 115.0365 mm): Pad 17 [Net-(U6-P0.5)] of U6 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(112.6930 mm, 115.7865 mm): Segment of U6 on B.Silkscreen
+    @(112.7430 mm, 114.5365 mm): Pad 18 [Net-(BL_TX3-~)] of U6 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(112.6930 mm, 115.7865 mm): Segment of U6 on B.Silkscreen
+    @(112.7430 mm, 114.0365 mm): Pad 19 [Net-(U6-P0.3)] of U6 on B.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(115.6930 mm, 115.7865 mm): Segment of U6 on B.Silkscreen
     @(114.9430 mm, 115.7365 mm): Pad 12 [GND] of U6 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.6930 mm, 115.7865 mm): Segment of U6 on B.Silkscreen
+    @(113.4430 mm, 115.7365 mm): Pad 15 [unconnected-(U6-P0.7-Pad15)] of U6 on B.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(115.6930 mm, 115.7865 mm): Segment of U6 on B.Silkscreen
@@ -1784,7 +1740,7 @@
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(115.6930 mm, 115.7865 mm): Segment of U6 on B.Silkscreen
-    @(113.4430 mm, 115.7365 mm): Pad 15 [unconnected-(U6-P0.7-Pad15)] of U6 on B.Cu
+    @(115.6430 mm, 115.7365 mm): Pad 11 [Net-(U6-P1.2)] of U6 on B.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(115.6930 mm, 115.7865 mm): Segment of U6 on B.Silkscreen
@@ -1800,11 +1756,11 @@
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(121.4750 mm, 106.5750 mm): Reference field of U3
-    @(122.7500 mm, 107.5000 mm): Pad 1 [GND] of TP2 on B.Cu
+    @(121.9500 mm, 106.7000 mm): PTH pad 1 [GND] of TP2
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(121.4750 mm, 106.5750 mm): Reference field of U3
-    @(121.9500 mm, 106.7000 mm): PTH pad 1 [GND] of TP2
+    @(122.7500 mm, 107.5000 mm): Pad 1 [GND] of TP2 on B.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(121.4750 mm, 106.5750 mm): Reference field of U3
@@ -1864,14 +1820,6 @@
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(104.3070 mm, 104.2135 mm): Segment of U4 on B.Silkscreen
-    @(106.5570 mm, 104.2635 mm): Pad 15 [unconnected-(U4-P0.7-Pad15)] of U4 on B.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(104.3070 mm, 104.2135 mm): Segment of U4 on B.Silkscreen
-    @(107.2570 mm, 104.2635 mm): Pad 16 [unconnected-(U4-P0.6-Pad16)] of U4 on B.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(104.3070 mm, 104.2135 mm): Segment of U4 on B.Silkscreen
     @(104.3570 mm, 104.2635 mm): Pad 11 [Net-(U4-P1.2)] of U4 on B.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
@@ -1881,6 +1829,14 @@
     Local override; warning
     @(104.3070 mm, 104.2135 mm): Segment of U4 on B.Silkscreen
     @(105.5570 mm, 104.2635 mm): Pad 13 [Net-(U4-P1.1)] of U4 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(104.3070 mm, 104.2135 mm): Segment of U4 on B.Silkscreen
+    @(106.5570 mm, 104.2635 mm): Pad 15 [unconnected-(U4-P0.7-Pad15)] of U4 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(104.3070 mm, 104.2135 mm): Segment of U4 on B.Silkscreen
+    @(107.2570 mm, 104.2635 mm): Pad 16 [unconnected-(U4-P0.6-Pad16)] of U4 on B.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(104.3070 mm, 107.2135 mm): Segment of U4 on B.Silkscreen
@@ -1916,10 +1872,6 @@
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(107.3070 mm, 104.2135 mm): Segment of U4 on B.Silkscreen
-    @(107.2570 mm, 104.2635 mm): Pad 16 [unconnected-(U4-P0.6-Pad16)] of U4 on B.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(107.3070 mm, 104.2135 mm): Segment of U4 on B.Silkscreen
     @(107.2570 mm, 104.9635 mm): Pad 17 [Net-(U4-P0.5)] of U4 on B.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
@@ -1929,6 +1881,10 @@
     Local override; warning
     @(107.3070 mm, 104.2135 mm): Segment of U4 on B.Silkscreen
     @(107.2570 mm, 105.9635 mm): Pad 19 [Net-(U4-P0.3)] of U4 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(107.3070 mm, 104.2135 mm): Segment of U4 on B.Silkscreen
+    @(107.2570 mm, 104.2635 mm): Pad 16 [unconnected-(U4-P0.6-Pad16)] of U4 on B.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(107.3070 mm, 107.2135 mm): Segment of U4 on B.Silkscreen
@@ -1948,11 +1904,11 @@
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(107.3070 mm, 107.2135 mm): Segment of U4 on B.Silkscreen
-    @(105.0570 mm, 107.1635 mm): Pad 5 [/single esc 2/C2CK_0] of U4 on B.Cu
+    @(104.3570 mm, 107.1635 mm): Pad 6 [/single esc 2/C2D_0] of U4 on B.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(107.3070 mm, 107.2135 mm): Segment of U4 on B.Silkscreen
-    @(104.3570 mm, 107.1635 mm): Pad 6 [/single esc 2/C2D_0] of U4 on B.Cu
+    @(105.0570 mm, 107.1635 mm): Pad 5 [/single esc 2/C2CK_0] of U4 on B.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(105.3751 mm, 117.3886 mm): Reference field of R76
@@ -1981,10 +1937,6 @@
     Local override; warning
     @(98.7551 mm, 105.5500 mm): Segment of D6 on B.Silkscreen
     @(96.1701 mm, 106.1900 mm): Pad 1 [/RC_IN_0] of TP3 on B.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(98.7551 mm, 105.5500 mm): Segment of D6 on B.Silkscreen
-    @(95.8907 mm, 105.7582 mm): PTH pad 1 [/RC_IN_0] of TP3
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(101.4500 mm, 93.0000 mm): Reference field of FET6
@@ -2017,6 +1969,14 @@
     Local override; warning
     @(96.9000 mm, 100.2200 mm): Reference field of R30
     @(98.4000 mm, 100.8000 mm): Pad 1 [Net-(D4-K)] of D4 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(100.1700 mm, 96.9000 mm): Reference field of R39
+    @(101.4500 mm, 98.0700 mm): Pad 9 [/single esc 2/PHASE_C_0] of FET6 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(98.2800 mm, 121.0000 mm): Reference field of R81
+    @(97.4600 mm, 120.7000 mm): Pad 1 [Net-(FET12-G1)] of R84 on B.Cu
 
 ** Found 0 unconnected pads **
 
