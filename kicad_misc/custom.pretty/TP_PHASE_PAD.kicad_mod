@@ -5,13 +5,6 @@
   (fp_text value TP_PHASE_SMD (at 0 -0.5) (layer F.Fab) hide
     (effects (font (size 1 1) (thickness 0.15)))
   )
-  (fp_arc (start -0.381 0.635) (end -0.381 1.143) (angle 90) (layer Edge.Cuts) (width 0.1))
-  (fp_arc (start 0.381 0.635) (end 0.889 0.635) (angle 90) (layer Edge.Cuts) (width 0.1))
-  (fp_arc (start -1.397 0.508) (end -1.397 0) (angle 90) (layer Edge.Cuts) (width 0.1))
-  (fp_arc (start 1.397 0.508) (end 0.889 0.508) (angle 90) (layer Edge.Cuts) (width 0.1))
-  (fp_line (start -0.889 0.508) (end -0.889 0.635) (layer Edge.Cuts) (width 0.1))
-  (fp_line (start -0.381 1.143) (end 0.381 1.143) (layer Edge.Cuts) (width 0.1))
-  (fp_line (start 0.889 0.635) (end 0.889 0.508) (layer Edge.Cuts) (width 0.1))
   (fp_circle (center 0 0.635) (end 0.762 0) (layer Eco2.User) (width 0.15))
   (pad 1 thru_hole circle (at 0 1.1684) (size 1.4 1.4) (drill 0.8) (layers *.Cu *.Mask))
   (pad 1 thru_hole circle (at 0.381 0.381) (size 0.635 0.635) (drill 0.3302) (layers *.Cu *.Mask))
